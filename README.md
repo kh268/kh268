@@ -15,7 +15,7 @@ If you've switched support tools, [I'd love to hear what got lost in the move](h
 - **[Say When](https://say-when.say-when.workers.dev/)** turns a subscription pricing page into a receipt. Pick a plan and see what you'll pay, how much an extra renewal would cost, and when to cancel.
 - **[The Salt Collections](https://kh268.github.io/salt/)** · A teammate and I built a system that sends **about 80% of guest replies** automatically. I built the Knowledge Hub where staff update the answers.
 - **[PokéScout](https://github.com/kh268/pokescout-agent)** identifies Pokémon cards from images, compares prices and condition across Japanese listings, and suggests purchases within a budget. Demo purchases are simulated.
-- **Functional & Field Guides** · I built a prototype to help students explore career paths, find learning resources, and pick a first project.
+- **Private project** · I built a prototype to help students explore career paths, find learning resources, and pick a first project.
 
 ## Research & engineering
 
