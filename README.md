@@ -2,7 +2,7 @@
 
 I build **AI agents** and study **math and computer science at Minerva University**. I'm especially interested in how agents decide when to act and when to ask a person for help.
 
-[Portfolio](https://kh268.github.io/) · [LinkedIn](https://www.linkedin.com/in/kien-han-3847502a0/)
+[LinkedIn](https://www.linkedin.com/in/kien-han-3847502a0/)
 
 ## Building Sailina
 
@@ -31,7 +31,7 @@ My AI agent starts with a card photo. Gemini identifies the Pokémon card, Qwen 
 ## Research & engineering
 
 - **Few-shot AI for industrial inspection** · Can more reference images make a detector miss a defect? With PyTorch and DINOv2, I track which defects fall off a fixed-length inspection list as I vary the examples of normal products.
-- **[Matching algorithms](https://kh268.github.io/#research)** · I benchmarked the Hungarian algorithm and cost-scaling methods in C++ to study how graph structure affects runtime.
+- **Matching algorithms** · I benchmarked the Hungarian algorithm and cost-scaling methods in C++ to study how graph structure affects runtime.
 - **[Teacher Allocation Optimizer](https://github.com/tony-ng-vn/Soda-hack)** · I built a C++ min-cost max-flow solver. A dashboard compares subject coverage, workloads, and travel against a strategy that assigns the nearest teacher first.
 - **[QuoteBridge](https://github.com/nganhuongg/multi-hop-quote-correction)** · We used Codex as an AI coding agent to inspect a failed Uniswap v4 quote on Tempo. I helped build a Python prototype that reconstructs the quote hop by hop and verifies it against a full transaction on a local fork.
 - **[Bay Area Urban Planner](https://github.com/kh268/urban-planner)** · I worked on the FastAPI backend and models that let users explore how changes in vegetation cover might affect surface temperature and air quality.
