@@ -1,27 +1,30 @@
 # Hi, I'm Kien 👋
 
-I study **math and computer science at Minerva University**. I'm open for any collaborations, build something useful, and learn a ridiculous amount along the way.
+I study **math and computer science at Minerva University**. I build AI agents and work on computer vision and graph algorithms.
 
-## A few projects
+## Building Sailina
 
-1. **[AI guest messaging at The Salt Collections](https://kh268.github.io/salt/)** 🏝️  
-   With one teammate, I built an AI system that now sends about **80% of guest replies** for a hospitality company in Da Nang, plus the **Knowledge Hub** staff use to keep its answers up to date. I wrote up how it works in a [case study](https://kh268.github.io/salt/).
+A support ticket says *resolved*, but the customer is still waiting for a refund. If the team switches help desks tomorrow, who remembers to follow up?
 
-2. **[PokéScout](https://github.com/kh268/pokescout-agent)** 🃏  
-   I built an **AI-powered buying agent** that researches Japanese Pokémon card listings and turns marketplace evidence into budget-aware purchase plans. It brings together image-based card identification, listing analysis, and deterministic decision-making. Demo transactions are simulated.
+**Sailina** is my early-stage startup. I'm building an AI agent that learns how teams work across apps and helps them move their data and workflows when they switch platforms. For that refund, I want Sailina to bring the original decision, the person responsible, and the due date into the new help desk.
 
-3. **Few-shot defect detection** 🔍  
-   I develop and evaluate models that spot defects in industrial products using just a few normal reference images. Built with **Python, PyTorch, and DINOv2**, with experiments on different product types and failure analysis.
+If you've switched support tools, [I'd love to hear what got lost in the move](https://www.linkedin.com/in/kien-han-3847502a0/).
 
-4. **[Teacher Allocation Optimizer](https://github.com/tony-ng-vn/Soda-hack)** 🚸  
-   I built a **C++ min-cost max-flow solver** to match teachers to schools around subject needs, capacity, and travel. Connected it to a **Flask API and Next.js interface** so users can explore allocations.
+## Selected projects
 
-5. **[QuoteBridge](https://github.com/nganhuongg/multi-hop-quote-correction)** 🔗  
-   I contributed to a team prototype that recovers candidate quotes for supported **Uniswap v4/Tempo swap routes** and checks them through full-transaction simulations on a local fork.
+- **[Say When](https://say-when.say-when.workers.dev/)** turns a subscription pricing page into a receipt. Pick a plan and see what you'll pay, how much an extra renewal would cost, and when to cancel.
+- **[The Salt Collections](https://kh268.github.io/salt/)** · A teammate and I built a system that sends **about 80% of guest replies** automatically. I built the Knowledge Hub where staff update the answers.
+- **[PokéScout](https://github.com/kh268/pokescout-agent)** identifies Pokémon cards from images, compares prices and condition across Japanese listings, and suggests purchases within a budget. Demo purchases are simulated.
+- **Functional & Field Guides** · I built a prototype to help students explore career paths, find learning resources, and pick a first project.
 
-6. **[Bay Area Urban Planner](https://github.com/kh268/urban-planner)** 🌿  
-   I worked on the **math, ML, and backend** for a dashboard combining vegetation, temperature, and air-quality data across the Bay Area.
+## Research & engineering
+
+- **Few-shot defect detection** · I use PyTorch and DINOv2 to study how the choice of reference images affects which industrial defects a model catches.
+- **[Matching algorithms](https://kh268.github.io/#research)** · I implemented and benchmarked C++ algorithms for bipartite matching and minimum-cost flow to see how graph structure affects runtime.
+- **[Teacher Allocation Optimizer](https://github.com/tony-ng-vn/Soda-hack)** · I built a C++ min-cost max-flow solver that matches teachers to schools by subject, capacity, and travel distance.
+- **[QuoteBridge](https://github.com/nganhuongg/multi-hop-quote-correction)** · I helped build a prototype that recovers swap quotes for Uniswap v4 and Tempo routes and tests them by simulating the full transaction on a local fork.
+- **[Bay Area Urban Planner](https://github.com/kh268/urban-planner)** · I worked on the models and backend for a dashboard that maps vegetation, temperature, and air quality across the Bay Area.
 
 I've also taught C++ to high school students. Yes, voluntarily. 😅
 
-[Say hi on LinkedIn](https://www.linkedin.com/in/kien-han-3847502a0/)
+[Portfolio](https://kh268.github.io/) · [Say hi on LinkedIn](https://www.linkedin.com/in/kien-han-3847502a0/)
